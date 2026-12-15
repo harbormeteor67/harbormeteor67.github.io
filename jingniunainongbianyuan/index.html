@@ -1,0 +1,1034 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>精牛奶农边缘控制视频_牧场智控教学视频_奶农边缘监控解决方案</title>
+<meta name="description" content="精牛奶农边缘控制视频官方站，聚焦奶农边缘控制视频技术、精牛奶牛饲养监控与牧场边缘节点部署，提供视频教程、方案解析与现场案例，助力牧场数字化升级。">
+<meta name="keywords" content="精牛奶农边缘控制视频,奶农边缘控制,精牛奶牛养殖监控视频,牧场边缘计算方案">
+<link rel="canonical" href="https://www.jingniu-edge.example/">
+<meta property="og:title" content="精牛奶农边缘控制视频_牧场智控教学视频_奶农边缘监控解决方案">
+<meta property="og:description" content="精牛奶农边缘控制视频聚焦牧场边缘节点、奶牛状态识别与精饲料投喂联动，提供可落地的视频教程与方案解析。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "精牛奶农边缘控制视频",
+  "url": "https://www.jingniu-edge.example/",
+  "description": "专注精牛奶农边缘控制视频内容与牧场边缘控制解决方案，覆盖奶牛行为监控、边缘节点部署与视频教学。",
+  "foundingDate": "2019-05-01",
+  "areaServed": "中国大陆",
+  "sameAs": ["https://www.jingniu-edge.example/channels"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "精牛奶农边缘控制视频",
+  "url": "https://www.jingniu-edge.example/",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.jingniu-edge.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f6f8b;
+  --brand-deep:#134b60;
+  --brand-light:#e8f3f6;
+  --accent:#e0a03c;
+  --accent-soft:#fdf3e2;
+  --ink:#17262e;
+  --ink-soft:#48606c;
+  --line:#d7e3e8;
+  --bg:#f6fafb;
+  --white:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(23,38,46,.08);
+  --shadow-hover:0 18px 44px rgba(19,75,96,.18);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--brand-deep);text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;font-weight:700;letter-spacing:.01em;}
+h1{font-size:clamp(1.7rem,4.2vw,2.7rem);}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem);}
+h3{font-size:clamp(1.1rem,1.8vw,1.3rem);}
+p{margin:0 0 1em;}
+.wrap{width:min(100% - 2.5rem,var(--maxw));margin-inline:auto;}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(246,250,251,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;color:var(--brand-deep);}
+.logo:hover{text-decoration:none;}
+.logo-mark{
+  width:2.2rem;height:2.2rem;flex:0 0 auto;border-radius:12px;
+  background:linear-gradient(135deg,var(--brand),#2f93b4);
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(31,111,139,.35);
+}
+.logo-text small{display:block;font-size:.68rem;font-weight:500;color:var(--ink-soft);letter-spacing:.06em;}
+.nav{margin-left:auto;}
+.nav-toggle{
+  display:none;background:var(--white);border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .8rem;font-size:.95rem;color:var(--brand-deep);cursor:pointer;
+}
+.nav-toggle:hover{background:var(--brand-light);}
+.nav-list{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;align-items:center;}
+.nav-list a{
+  display:block;padding:.5rem .8rem;border-radius:10px;font-size:.95rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;font-weight:500;
+}
+.nav-list a:hover,.nav-list a:focus-visible,.nav-list a.active{background:var(--brand-light);color:var(--brand-deep);text-decoration:none;}
+.header-cta{
+  background:var(--brand);color:#fff;border:none;border-radius:10px;padding:.55rem 1.1rem;
+  font-size:.92rem;font-weight:600;cursor:pointer;transition:background .2s,transform .2s;
+}
+.header-cta:hover{background:var(--brand-deep);transform:translateY(-1px);}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#0f3f52 0%,#1f6f8b 52%,#2c8aa8 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 22%,rgba(224,160,60,.32),transparent 55%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;padding:3.6rem 0 4rem;}
+.hero h1{margin-bottom:.7rem;}
+.hero-lead{font-size:1.02rem;color:#e4f1f6;max-width:34em;}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0 1.6rem;list-style:none;padding:0;}
+.hero-tags li{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  border-radius:999px;padding:.28rem .85rem;font-size:.85rem;color:#f1f9fc;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  border-radius:12px;padding:.78rem 1.5rem;font-weight:600;font-size:.96rem;
+  cursor:pointer;border:1px solid transparent;transition:transform .2s,background .2s,box-shadow .2s;
+}
+.btn-primary{background:var(--accent);color:#2b1c00;box-shadow:0 10px 26px rgba(224,160,60,.35);}
+.btn-primary:hover{background:#f0b354;transform:translateY(-2px);text-decoration:none;color:#2b1c00;}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.45);}
+.btn-ghost:hover{background:rgba(255,255,255,.22);text-decoration:none;color:#fff;}
+.hero-visual{border-radius:20px;overflow:hidden;box-shadow:0 26px 60px rgba(4,26,35,.45);border:1px solid rgba(255,255,255,.22);}
+.hero-visual img{width:100%;aspect-ratio:16/11;object-fit:cover;}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.8rem;}
+.hero-stats div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:12px;padding:.75rem .8rem;}
+.hero-stats strong{display:block;font-size:1.25rem;color:#ffe9c2;}
+.hero-stats span{font-size:.78rem;color:#d5e9f1;}
+
+/* section base */
+.section{padding:3.4rem 0;}
+.section-alt{background:var(--white);}
+.section-head{max-width:56rem;margin-bottom:2rem;}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.14em;
+  color:var(--brand);background:var(--brand-light);border-radius:999px;padding:.28rem .9rem;margin-bottom:.85rem;
+}
+.section-head p{color:var(--ink-soft);margin-bottom:0;}
+
+/* about grid */
+.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.2rem;align-items:start;}
+.about-card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow);
+}
+.fact-list{list-style:none;padding:0;margin:0;display:grid;gap:.7rem;}
+.fact-list li{display:flex;gap:.7rem;align-items:flex-start;font-size:.94rem;color:var(--ink-soft);}
+.fact-list b{color:var(--brand-deep);}
+.dot{width:.55rem;height:.55rem;border-radius:50%;background:var(--accent);margin-top:.6rem;flex:0 0 auto;}
+
+/* filter + cards */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;margin-bottom:1.4rem;}
+.search-box{display:flex;gap:.5rem;flex:1 1 18rem;max-width:26rem;}
+.search-box input{
+  flex:1;border:1px solid var(--line);border-radius:10px;padding:.62rem .9rem;font-size:.94rem;
+  background:var(--white);color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(31,111,139,.16);}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem;list-style:none;padding:0;}
+.chip{
+  border:1px solid var(--line);background:var(--white);border-radius:999px;
+  padding:.4rem 1rem;font-size:.88rem;color:var(--ink-soft);cursor:pointer;transition:all .2s;font-weight:500;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+.chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.grid-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#bcd9e3;}
+.card-media{position:relative;overflow:hidden;background:#dbe9ef;}
+.card-media img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .5s;}
+.card:hover .card-media img{transform:scale(1.06);}
+.badge{
+  position:absolute;top:.75rem;left:.75rem;background:rgba(15,63,82,.86);color:#fff;
+  font-size:.74rem;padding:.22rem .7rem;border-radius:999px;letter-spacing:.04em;
+}
+.card-body{padding:1.1rem 1.15rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.card-body h3{margin:0;font-size:1.05rem;}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-soft);}
+.card-meta{font-size:.78rem;color:#7d939e;display:flex;gap:.8rem;flex-wrap:wrap;}
+.card-foot{
+  display:flex;align-items:center;gap:.6rem;margin-top:auto;padding-top:.85rem;border-top:1px dashed var(--line);
+}
+.react-btn{
+  display:inline-flex;align-items:center;gap:.35rem;background:var(--bg);border:1px solid var(--line);
+  border-radius:999px;padding:.3rem .8rem;font-size:.82rem;color:var(--ink-soft);cursor:pointer;transition:all .2s;
+}
+.react-btn:hover{border-color:var(--brand);color:var(--brand-deep);background:var(--brand-light);}
+.react-btn.is-liked{background:#fff0f0;border-color:#f0a6a6;color:#c33a3a;}
+.react-btn.is-saved{background:var(--accent-soft);border-color:#e6c58c;color:#9a6a12;}
+.empty-tip{display:none;text-align:center;padding:2.4rem 1rem;color:var(--ink-soft);background:var(--white);border:1px dashed var(--line);border-radius:var(--radius);}
+
+/* process */
+.process{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:step;}
+.step{
+  position:relative;background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.6rem 1.2rem 1.3rem;transition:box-shadow .25s,transform .25s;
+}
+.step:hover{box-shadow:var(--shadow-hover);transform:translateY(-4px);}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-.85rem;left:1.2rem;width:2rem;height:2rem;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;font-weight:700;font-size:.9rem;
+  box-shadow:0 6px 14px rgba(31,111,139,.32);
+}
+.step h3{font-size:1rem;margin-bottom:.4rem;}
+.step p{font-size:.88rem;color:var(--ink-soft);margin:0;}
+
+/* faq */
+.faq-list{display:grid;gap:.85rem;}
+.faq-item{background:var(--white);border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1.05rem 1.15rem;
+  font-size:.98rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;
+  justify-content:space-between;gap:1rem;align-items:center;font-family:inherit;
+}
+.faq-q:hover{background:var(--brand-light);}
+.faq-q .icon{color:var(--brand);font-size:1.15rem;transition:transform .25s;flex:0 0 auto;}
+.faq-item.open .faq-q .icon{transform:rotate(45deg);}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.15rem;
+  color:var(--ink-soft);font-size:.92rem;
+}
+.faq-item.open .faq-a{max-height:22rem;padding-bottom:1.05rem;}
+
+/* cases */
+.case-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;}
+.case{
+  display:grid;grid-template-columns:150px 1fr;gap:1rem;background:var(--white);
+  border:1px solid var(--line);border-radius:var(--radius);padding:1rem;transition:box-shadow .25s;
+}
+.case:hover{box-shadow:var(--shadow-hover);}
+.case img{border-radius:12px;width:100%;height:100%;object-fit:cover;aspect-ratio:1/1;}
+.case h3{font-size:1rem;margin-bottom:.3rem;}
+.case p{font-size:.88rem;color:var(--ink-soft);margin:0 0 .5rem;}
+.case .tagline{font-size:.78rem;color:var(--brand);font-weight:600;}
+
+/* comments */
+.comment-box{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;}
+.comment-list{list-style:none;margin:0 0 1rem;padding:0;display:grid;gap:1rem;}
+.comment-list li{border-bottom:1px dashed var(--line);padding-bottom:.9rem;}
+.comment-list b{color:var(--brand-deep);font-size:.92rem;}
+.comment-list time{font-size:.78rem;color:#7d939e;margin-left:.5rem;}
+.comment-list p{margin:.3rem 0 0;font-size:.9rem;color:var(--ink-soft);}
+.comment-form{display:grid;gap:.7rem;}
+.comment-form textarea,.comment-form input{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.65rem .9rem;
+  font-family:inherit;font-size:.94rem;color:var(--ink);background:var(--bg);resize:vertical;
+}
+.comment-form textarea:focus,.comment-form input:focus{outline:none;border-color:var(--brand);background:#fff;box-shadow:0 0 0 3px rgba(31,111,139,.14);}
+
+/* newsletter / cta band */
+.cta-band{
+  background:linear-gradient(120deg,#134b60,#1f6f8b 60%,#2f93b4);
+  color:#fff;border-radius:20px;padding:2.4rem;display:grid;
+  grid-template-columns:1.1fr .9fr;gap:1.8rem;align-items:center;
+}
+.cta-band h2{color:#fff;}
+.cta-band p{color:#dbeef5;margin-bottom:0;}
+.subscribe{display:flex;gap:.6rem;flex-wrap:wrap;}
+.subscribe input{
+  flex:1 1 12rem;border:1px solid rgba(255,255,255,.45);border-radius:10px;padding:.7rem .9rem;
+  background:rgba(255,255,255,.14);color:#fff;font-size:.94rem;
+}
+.subscribe input::placeholder{color:#c9e3ec;}
+.subscribe input:focus{outline:none;background:rgba(255,255,255,.22);border-color:#fff;}
+.subscribe button{
+  background:var(--accent);border:none;border-radius:10px;padding:.7rem 1.4rem;font-weight:700;
+  color:#2b1c00;cursor:pointer;font-size:.94rem;transition:background .2s;
+}
+.subscribe button:hover{background:#f0b354;}
+.form-msg{font-size:.85rem;color:#ffe9c2;min-height:1.2em;}
+
+/* footer */
+.site-footer{background:#10333f;color:#c9dfe7;padding:2.8rem 0 1.6rem;margin-top:2rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem;}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.9rem;}
+.site-footer a{color:#c9dfe7;font-size:.9rem;}
+.site-footer a:hover{color:#fff;}
+.footer-links{list-style:none;padding:0;margin:0;display:grid;gap:.5rem;}
+.footer-about p{font-size:.88rem;color:#a9c6d1;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#93b2bf;
+}
+
+/* toast + top button */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:var(--brand-deep);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;box-shadow:0 12px 30px rgba(6,32,42,.35);opacity:0;pointer-events:none;
+  transition:opacity .3s,transform .3s;z-index:120;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(19,75,96,.35);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:110;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand-deep);transform:translateY(-3px);}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(10,32,42,.6);display:none;place-items:center;
+  padding:1.2rem;z-index:130;backdrop-filter:blur(3px);
+}
+.modal-mask.show{display:grid;}
+.modal{
+  background:#fff;border-radius:18px;max-width:34rem;width:100%;padding:1.7rem;
+  box-shadow:0 26px 70px rgba(6,32,42,.4);max-height:88vh;overflow:auto;
+}
+.modal h3{margin-bottom:.5rem;}
+.modal p{font-size:.92rem;color:var(--ink-soft);}
+.modal-close{
+  float:right;background:var(--bg);border:1px solid var(--line);border-radius:8px;
+  width:2rem;height:2rem;cursor:pointer;color:var(--ink-soft);font-size:1rem;line-height:1;
+}
+.modal-close:hover{background:var(--brand-light);color:var(--brand-deep);}
+.modal .author-row{display:flex;gap:.9rem;align-items:center;margin-bottom:1rem;}
+.modal .author-row img{width:66px;height:66px;border-radius:50%;object-fit:cover;}
+.modal-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.1rem;}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:2.8rem 0 3rem;}
+  .hero-visual{order:-1;}
+  .grid-cards{grid-template-columns:repeat(2,1fr);}
+  .process{grid-template-columns:repeat(2,1fr);}
+  .about-grid{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .cta-band{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .header-bar{padding:.6rem 0;}
+  .nav-toggle{display:inline-flex;margin-left:auto;}
+  .nav{order:3;flex-basis:100%;margin-left:0;}
+  .nav-list{flex-direction:column;align-items:stretch;display:none;gap:.25rem;padding:.5rem 0 .8rem;}
+  .nav-list.show{display:flex;}
+  .header-cta{display:none;}
+  .grid-cards{grid-template-columns:1fr;}
+  .process{grid-template-columns:1fr;}
+  .case-grid{grid-template-columns:1fr;}
+  .case{grid-template-columns:1fr;}
+  .case img{aspect-ratio:16/9;}
+  .hero-stats{grid-template-columns:1fr 1fr;}
+  .section{padding:2.4rem 0;}
+  .cta-band{padding:1.7rem;}
+  .footer-grid{grid-template-columns:1fr;}
+}
+@media (max-width:480px){
+  .wrap{width:min(100% - 1.6rem,var(--maxw));}
+  .hero-stats{grid-template-columns:1fr;}
+  .hero-actions .btn{flex:1 1 100%;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-bar">
+    <a href="#top" class="logo" aria-label="精牛奶农边缘控制视频 首页">
+      <span class="logo-mark">精牛</span>
+      <span class="logo-text">精牛奶农边缘控制视频<small>牧场边缘智控影像平台</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">菜单</button>
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <ul class="nav-list" id="navList">
+        <li><a href="#about">平台概览</a></li>
+        <li><a href="#videos">视频专栏</a></li>
+        <li><a href="#workflow">部署流程</a></li>
+        <li><a href="#cases">现场案例</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#talk">牧场留言</a></li>
+      </ul>
+    </nav>
+    <button class="header-cta" id="openAuthor">创作团队</button>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <p class="eyebrow" style="background:rgba(255,255,255,.16);color:#ffe9c2">奶农边缘控制 · 影像教学</p>
+        <h1 id="heroTitle">精牛奶农边缘控制视频：让牧场决策发生在牛舍边上</h1>
+        <p class="hero-lead">我们把镜头对准牛舍、挤奶厅与草料间，用一段段可复现的精牛奶农边缘控制视频，讲清边缘节点怎么装、数据怎么算、控制指令怎么回到设备上。无论你是百头家庭牧场，还是千头规模场，都能从中找到可直接抄作业的配置思路。</p>
+        <ul class="hero-tags">
+          <li>边缘节点部署</li>
+          <li>奶牛行为识别</li>
+          <li>精饲料投喂联动</li>
+          <li>断网续传策略</li>
+          <li>视频教程拆解</li>
+        </ul>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#videos">观看视频专栏</a>
+          <a class="btn btn-ghost" href="#workflow">了解部署流程</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>420+</strong><span>精牛奶农边缘控制视频</span></div>
+          <div><strong>96 个</strong><span>牧场影像实录场景</span></div>
+          <div><strong>7 年</strong><span>边缘控制现场沉淀</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1527153857715-3908f2bae5e8?auto=format&fit=crop&w=1200&q=80" alt="牧场牛舍内的奶牛群与边缘控制摄像头安装示意" width="1200" height="825" loading="eager" decoding="async">
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">平台概览</span>
+        <h2 id="aboutTitle">精牛奶农边缘控制视频要解决什么问题</h2>
+        <p>奶源品质、饲料成本与奶牛舒适度三者互相牵制。传统做法把所有视频流回传到云端，网络一抖，识别就停；而精牛奶农边缘控制视频主张把算力前置到牛舍旁边，用本地节点完成识别与控制，让奶农在手机端就能看到"此刻发生了什么、下一步该调什么"。</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-card">
+          <h3>三条核心主张</h3>
+          <p>第一，控制要快。舍内冷热应激、卧栏占用、反刍时长这些信号，从抓到识别再到联动风机与喷淋，链路必须压在本地。第二，部署要轻。不少牧场的弱电条件有限，边缘节点需要做到断电恢复自启、双网冗余、单人可装。第三，结果要看得懂。视频教程不只讲设备型号，更讲"这一步做完，牛群行为数据会怎样变化"，让管理者能把影像和产奶曲线对上。</p>
+          <p>我们持续整理精牛奶农边缘控制视频素材：设备开箱、接线、参数标定、异常回放、误报排查，每一类都配可下载的清单，方便牧场电工与场长照着走一遍。</p>
+          <ul class="fact-list">
+            <li><span class="dot"></span><span><b>本地闭环：</b>识别、判定、下发三段均在边缘节点完成，云端只做汇总与长周期分析。</span></li>
+            <li><span class="dot"></span><span><b>影像可追溯：</b>关键事件自动切片留存，争议事件可导出带时间戳的片段作为依据。</span></li>
+            <li><span class="dot"></span><span><b>人机协同：</b>饲喂调整、风扇启停建议先给到值班人员确认，避免误动作影响产奶。</span></li>
+          </ul>
+        </div>
+        <div class="about-card">
+          <h3>平台内容结构一览</h3>
+          <p>整个站点围绕精牛奶农边缘控制视频展开，内容按"先看再做"的顺序组织：上手课讲清边缘控制的基本概念与奶农关心的成本账；进阶课拆解识别模型在牛舍光照、遮挡与群养条件下的调优；现场课直接走进真实牧场，呈现布线、防水、防潮与运维细节。</p>
+          <p>此外，我们保留了大量"失败片段"：镜头被水汽糊住、夜间红外不达标、节点过载导致丢帧——这些问题在精牛奶农边缘控制视频里同样重要，因为踩过的坑比顺利的过程更有参考价值。</p>
+          <p>所有视频均支持按标签筛选，可按边缘节点、奶牛识别、投喂联动、运维排障四类快速定位，并配套文字稿，方便牧场把关键步骤打印上墙。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="videos" aria-labelledby="videosTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">视频专栏</span>
+        <h2 id="videosTitle">精牛奶农边缘控制视频精选</h2>
+        <p>以下选集均来自牧场一线拍摄，覆盖设备安装、模型调优、控制联动与故障排查。你可以按标签筛选，或在搜索框输入关键词，页面会即时过滤出匹配的视频。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label for="videoSearch" class="sr-only">搜索精牛奶农边缘控制视频</label>
+          <input type="search" id="videoSearch" placeholder="搜索：边缘节点 / 挤奶厅 / 喷淋联动…" autocomplete="off">
+        </div>
+        <div class="chips" id="chipGroup" role="group" aria-label="视频标签筛选">
+          <button class="chip is-active" data-tag="all">全部</button>
+          <button class="chip" data-tag="edge">边缘节点</button>
+          <button class="chip" data-tag="cow">奶牛识别</button>
+          <button class="chip" data-tag="feed">投喂联动</button>
+          <button class="chip" data-tag="ops">运维排障</button>
+        </div>
+      </div>
+
+      <div class="grid-cards" id="videoGrid">
+
+        <article class="card" data-tag="edge">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1560493676-04071c5f467b?auto=format&fit=crop&w=900&q=80" alt="牛舍屋顶下安装边缘控制节点机箱的现场画面" loading="lazy" width="900" height="562">
+            <span class="badge">上手课</span>
+          </div>
+          <div class="card-body">
+            <h3>边缘节点上墙：一人两小时完成安装</h3>
+            <p>从定位、打孔、走线到通电自检，完整演示一台边缘控制节点如何固定在牛舍横梁附近，并避开滴水与氨气直吹区域。</p>
+            <div class="card-meta"><span>时长 18:20</span><span>难度 入门</span></div>
+            <div class="card-foot">
+              <button class="react-btn like-btn" type="button" data-count="128">赞 128</button>
+              <button class="react-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="cow">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1546445317-29f4545e9d53?auto=format&fit=crop&w=900&q=80" alt="牛舍内奶牛卧栏行为识别画面与摄像头视角示意" loading="lazy" width="900" height="562">
+            <span class="badge">进阶课</span>
+          </div>
+          <div class="card-body">
+            <h3>卧栏占用与反刍时长识别调优</h3>
+            <p>讲解如何依据舍内逆光、栏杆遮挡与牛群走动，调整识别区域与置信阈值，让精牛奶农边缘控制视频的判定结果更贴近人工巡栏。</p>
+            <div class="card-meta"><span>时长 24:05</span><span>难度 进阶</span></div>
+            <div class="card-foot">
+              <button class="react-btn like-btn" type="button" data-count="245">赞 245</button>
+              <button class="react-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="feed">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1500595046743-cd271d694d30?auto=format&fit=crop&w=900&q=80" alt="草料间料车与自动投喂设备联动控制演示画面" loading="lazy" width="900" height="562">
+            <span class="badge">现场课</span>
+          </div>
+          <div class="card-body">
+            <h3>料车投喂与舍温喷淋的联动控制</h3>
+            <p>当识别到采食时间异常偏长或牛只聚集时，边缘节点如何给出投喂节奏建议，并在高温时段联动喷淋与风扇，全过程实录。</p>
+            <div class="card-meta"><span>时长 21:47</span><span>难度 进阶</span></div>
+            <div class="card-foot">
+              <button class="react-btn like-btn" type="button" data-count="176">赞 176</button>
+              <button class="react-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="edge">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1540324155974-752720f869e2?auto=format&fit=crop&w=900&q=80" alt="牧场弱电箱内边缘节点与双网冗余接线特写" loading="lazy" width="900" height="562">
+            <span class="badge">上手课</span>
+          </div>
+          <div class="card-body">
+            <h3>双网冗余与断网续传配置</h3>
+            <p>有线加无线双链路如何切换，本地存储保留多久，断网期间的影像与识别结果怎样排队补传，一条条在画面中演示清楚。</p>
+            <div class="card-meta"><span>时长 15:36</span><span>难度 入门</span></div>
+            <div class="card-foot">
+              <button class="react-btn like-btn" type="button" data-count="93">赞 93</button>
+              <button class="react-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="ops">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=900&q=80" alt="夜间牛舍红外补光下的边缘控制摄像头画面" loading="lazy" width="900" height="562">
+            <span class="badge">排障课</span>
+          </div>
+          <div class="card-body">
+            <h3>夜间红外与镜头起雾的处置办法</h3>
+            <p>水汽、氨气、粉尘是牛舍摄像头最常见的三种干扰。视频给出罩体加热、角度调整与清洁周期的具体做法，并展示处理前后的画面对比。</p>
+            <div class="card-meta"><span>时长 12:58</span><span>难度 入门</span></div>
+            <div class="card-foot">
+              <button class="react-btn like-btn" type="button" data-count="141">赞 141</button>
+              <button class="react-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="cow">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1516467508483-a7212febe31a?auto=format&fit=crop&w=900&q=80" alt="挤奶厅通道内奶牛排队通行与识别点抓拍画面" loading="lazy" width="900" height="562">
+            <span class="badge">现场课</span>
+          </div>
+          <div class="card-body">
+            <h3>挤奶厅通道的排队与步态抓拍</h3>
+            <p>从通道视角采集奶牛通行节奏，识别滞留与跛行倾向，配合精牛奶农边缘控制视频中的标定方法，把误报率压到可接受水平。</p>
+            <div class="card-meta"><span>时长 19:12</span><span>难度 进阶</span></div>
+            <div class="card-foot">
+              <button class="react-btn like-btn" type="button" data-count="207">赞 207</button>
+              <button class="react-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的视频，试试更换关键词或切换标签。</p>
+    </div>
+  </section>
+
+  <section class="section" id="workflow" aria-labelledby="workflowTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">部署流程</span>
+        <h2 id="workflowTitle">跟着视频走一遍：牧场边缘控制四步落地</h2>
+        <p>精牛奶农边缘控制视频的典型应用场景，大多可以按下面四步推进。每步都对应若干视频小节，牧场按自身条件选择版本即可。</p>
+      </div>
+      <div class="process">
+        <div class="step">
+          <h3>现场勘查</h3>
+          <p>确认牛舍结构、取电点、网络条件与镜头视野，标记氨气浓度高、滴水与常年逆光的区域，为后续点位选择与防护等级定标准。</p>
+        </div>
+        <div class="step">
+          <h3>节点安装</h3>
+          <p>将边缘控制节点固定在通风、可检修的位置，完成供电、双网接入与本地存储配置，通电后做一次自检并留存接线照片。</p>
+        </div>
+        <div class="step">
+          <h3>参数标定</h3>
+          <p>对照视频教程划定识别区域，设定卧栏、通道、采食区三类场景的阈值，并用人工巡栏结果做一轮校准，记录偏差。</p>
+        </div>
+        <div class="step">
+          <h3>联动运行</h3>
+          <p>把识别结果接入风机、喷淋与投喂提醒，先以建议模式运行一周，确认无频繁误动作后再开启自动执行，并设置每日巡检项。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="cases" aria-labelledby="casesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">现场案例</span>
+        <h2 id="casesTitle">不同规模牧场的精牛奶农边缘控制视频实践</h2>
+        <p>同样的边缘控制思路，落到百头家庭牧场与千头规模场，关注点完全不同。以下案例均以视频记录为主线，配以关键配置参数说明。</p>
+      </div>
+      <div class="case-grid">
+        <article class="case">
+          <img src="https://images.unsplash.com/photo-1518991876198-a9b5fc8f68ec?auto=format&fit=crop&w=600&q=80" alt="百头规模家庭牧场牛舍外观与边缘控制点位分布" loading="lazy" width="600" height="600">
+          <div>
+            <span class="tagline">家庭牧场 · 120 头</span>
+            <h3>一个节点管三栋舍</h3>
+            <p>牧场原有基础网络较差，方案选择本地存储加定时补传，重点解决夜间采食与卧栏占用记录。上线后巡栏次数减少，但异常牛只的发现时间反而提前了。</p>
+          </div>
+        </article>
+        <article class="case">
+          <img src="https://images.unsplash.com/photo-1504173010664-32509aeebb62?auto=format&fit=crop&w=600&q=80" alt="规模化牧场挤奶厅与自动控制系统布局实景" loading="lazy" width="600" height="600">
+          <div>
+            <span class="tagline">规模牧场 · 800 头</span>
+            <h3>挤奶厅与牛舍的分区控制</h3>
+            <p>按区域部署多个边缘节点并做统一时间同步，视频教程重点讲解跨节点事件对齐。管理者可在同一时间轴上回看挤奶通道与牛舍的关联变化。</p>
+          </div>
+        </article>
+        <article class="case">
+          <img src="https://images.unsplash.com/photo-1530550358588-9a2d2f3e9c8f?auto=format&fit=crop&w=600&q=80" alt="草料储存区与投喂通道的监控兼控制点位" loading="lazy" width="600" height="600">
+          <div>
+            <span class="tagline">饲草料区 · 专项</span>
+            <h3>投喂节奏的可视化复盘</h3>
+            <p>把投喂时间的视频片段与采食行为数据并列回放，帮助场长判断推料是否到位，精牛奶农边缘控制视频在此处更多承担"复盘工具"的角色。</p>
+          </div>
+        </article>
+        <article class="case">
+          <img src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&fit=crop&w=600&q=80" alt="牧场高处俯拍的牛舍通道与通风设备" loading="lazy" width="600" height="600">
+          <div>
+            <span class="tagline">高温季节 · 专项</span>
+            <h3>冷热应激应对的联动验证</h3>
+            <p>记录喷淋与风扇在不同温湿度下的启停序列，对照牛只聚集位置的变化，判断联动策略是否需要调整。整套验证过程均有视频留档。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faqTitle">关于精牛奶农边缘控制视频的高频疑问</h2>
+        <p>以下是牧场主在咨询与观看视频教程时最常提出的问题，点击标题即可展开查看解答。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">边缘控制节点必须联网才能工作吗？<span class="icon">＋</span></button>
+          <div class="faq-a"><p>不需要。识别、判定与设备联动都在本地完成，联网只用于数据汇总与远程查看。断网期间事件会按时间顺序存入本地，恢复后自动补传，因此短暂断线不会影响牛舍内的控制动作。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">摄像头需要特殊型号吗？旧设备能继续用吗？<span class="icon">＋</span></button>
+          <div class="faq-a"><p>只要支持标准视频流输出，多数在用摄像头都可以接入。关键在于安装位置与防护：牛舍内建议选择带罩体、支持夜间补光的型号，并避免镜头正对强逆光或长期受水汽直吹。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">识别结果出现误报，应该从哪里排查？<span class="icon">＋</span></button>
+          <div class="faq-a"><p>先看画面质量，再看区域划分，最后才调整阈值。多数误报来自镜头脏污、遮挡物移动或识别区域跨了通道；精牛奶农边缘控制视频的排障课给出了逐项核对清单，建议按顺序执行，不要一次性改动多个参数。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">视频教程能直接照着装吗，会不会有风险？<span class="icon">＋</span></button>
+          <div class="faq-a"><p>视频提供的是通用步骤与判断依据，具体施工仍需由具备电工作业条件的牧场人员按现场规范执行。涉及供电改造与高处作业时，请务必断电操作并使用合规防护用品。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">数据留在本地，牧场怎么做好备份与权限管理？<span class="icon">＋</span></button>
+          <div class="faq-a"><p>建议对本地存储设定循环覆盖策略，并定期导出关键事件片段。权限方面按"场长、值班、运维"三类角色分配，只有运维可修改参数，值班人员仅能查看与确认建议动作。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="talk" aria-labelledby="talkTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">牧场留言</span>
+        <h2 id="talkTitle">观看精牛奶农边缘控制视频后的现场反馈</h2>
+        <p>来自不同地区牧场管理者与运维人员的真实反馈，集中呈现了哪些视频小节最常被反复观看，以及他们在实践中做了哪些调整。</p>
+      </div>
+      <div class="comment-box">
+        <ul class="comment-list" id="commentList">
+          <li>
+            <b>河北 · 张场长</b><time datetime="2026-11-18">2026-11-18</time>
+            <p>按照卧栏识别那期视频重新划了区域，误报少了一大半。之前总是把牛只经过通道的动作算成占用，现在看着舒服多了。</p>
+          </li>
+          <li>
+            <b>内蒙古 · 刘工</b><time datetime="2026-11-06">2026-11-06</time>
+            <p>双网冗余那期对我们帮助最大。场里线路老化经常波动，配了自动切换之后，值班室再没出现过一片黑的情况。</p>
+          </li>
+          <li>
+            <b>山东 · 陈女士</b><time datetime="2026-10-27">2026-10-27</time>
+            <p>虽然说是边缘控制，但最打动我的是他们愿意把失败片段放出来。镜头起雾那段我反复看了三遍，回去就把罩体加热装上了。</p>
+          </li>
+        </ul>
+        <form class="comment-form" id="commentForm">
+          <label for="commentName" class="sr-only">你的称呼</label>
+          <input type="text" id="commentName" placeholder="你的称呼，例如：河南 · 王师傅" maxlength="30" required>
+          <label for="commentText" class="sr-only">留言内容</label>
+          <textarea id="commentText" rows="3" placeholder="说说你在牧场边缘控制实践中的经验或疑问…" maxlength="300" required></textarea>
+          <div><button class="btn btn-primary" type="submit" style="padding:.62rem 1.4rem">发布留言</button></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="ctaTitle">订阅精牛奶农边缘控制视频更新提醒</h2>
+          <p>新一期视频上线、部署清单更新或现场排障要点发布时，我们会第一时间发送短讯提醒。只发干货，随时可退订。</p>
+        </div>
+        <div>
+          <form class="subscribe" id="subscribeForm">
+            <label for="subMail" class="sr-only">邮箱或手机号</label>
+            <input type="text" id="subMail" placeholder="输入邮箱或手机号" required>
+            <button type="submit">订阅更新</button>
+          </form>
+          <p class="form-msg" id="subMsg" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <h3>精牛奶农边缘控制视频</h3>
+        <p>一个面向奶农与牧场运维的影像知识库，坚持把复杂的边缘控制讲成可以照着做的步骤，用真实牧场画面支撑每一次判断。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul class="footer-links">
+          <li><a href="#about">平台概览</a></li>
+          <li><a href="#videos">视频专栏</a></li>
+          <li><a href="#workflow">部署流程</a></li>
+          <li><a href="#cases">现场案例</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容分类</h3>
+        <ul class="footer-links">
+          <li><a href="#videos">边缘节点部署</a></li>
+          <li><a href="#videos">奶牛行为识别</a></li>
+          <li><a href="#videos">投喂与喷淋联动</a></li>
+          <li><a href="#faq">运维排障问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与支持</h3>
+        <ul class="footer-links">
+          <li><a href="#talk">牧场留言反馈</a></li>
+          <li><a href="#ctaTitle">订阅更新提醒</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 精牛奶农边缘控制视频 · 牧场边缘智控影像平台</span>
+      <span>内容仅供牧场现场参考，施工请遵循当地电气与安全规范</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorTitle">
+  <div class="modal">
+    <button class="modal-close" id="closeAuthor" aria-label="关闭弹窗">✕</button>
+    <div class="author-row">
+      <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80" alt="精牛奶农边缘控制视频创作团队负责人头像" width="200" height="200" loading="lazy">
+      <div>
+        <h3 id="authorTitle" style="margin-bottom:.15rem">精牛奶农边缘控制视频创作团队</h3>
+        <span style="font-size:.85rem;color:#7d939e">牧场影像与边缘控制内容出品</span>
+      </div>
+    </div>
+    <p>团队自 2019 年起长期驻场拍摄奶农边缘控制相关素材，累计整理四百余段视频与配套文字稿。成员包含牧场电气运维、视觉识别算法与影像记录三类角色，擅长把设备安装与参数标定过程拆成可核对的步骤。</p>
+    <p>内容原则很简单：能拍现场就不画示意图，能给出参数区间就不泛泛而谈。每条视频发布前都会在合作牧场完成一次完整复现，遇到失败片段也会保留并附上处置建议。</p>
+    <div class="modal-actions">
+      <button class="btn btn-primary" type="button" id="copyLinkBtn" style="padding:.6rem 1.2rem">复制本站链接</button>
+      <button class="btn btn-ghost" type="button" id="shareBtn" style="padding:.6rem 1.2rem;background:var(--brand-light);color:var(--brand-deep);border-color:var(--line)">分享给同事</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var navList = document.getElementById('navList');
+  navToggle.addEventListener('click', function(){
+    var open = navList.classList.toggle('show');
+    navToggle.setAttribute('aria-expanded', String(open));
+  });
+  navList.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navList.classList.remove('show');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- 导航高亮 ---------- */
+  var navLinks = Array.prototype.slice.call(navList.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 标签筛选 + 搜索过滤 ---------- */
+  var grid = document.getElementById('videoGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chipGroup .chip'));
+  var searchInput = document.getElementById('videoSearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tagOk = (activeTag === 'all') || (card.dataset.tag === activeTag);
+      var text = card.textContent.toLowerCase();
+      var qOk = q === '' || text.indexOf(q) !== -1;
+      var show = tagOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-active'); });
+      chip.classList.add('is-active');
+      activeTag = chip.dataset.tag;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* ---------- 点赞 + 收藏 ---------- */
+  grid.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var liked = likeBtn.classList.toggle('is-liked');
+      var base = parseInt(likeBtn.dataset.count, 10);
+      var cur = parseInt(likeBtn.textContent.replace(/[^\d]/g,''), 10) || base;
+      var next = liked ? cur + 1 : cur - 1;
+      likeBtn.textContent = (liked ? '已赞 ' : '赞 ') + next;
+      showToast(liked ? '已为这条视频点赞' : '已取消点赞');
+      return;
+    }
+    var saveBtn = e.target.closest('.save-btn');
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('is-saved');
+      saveBtn.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已加入收藏，稍后可在个人列表中查看' : '已取消收藏');
+    }
+  });
+
+  /* ---------- FAQ 折叠 ---------- */
+  var faqList = document.getElementById('faqList');
+  faqList.addEventListener('click', function(e){
+    var btn = e.target.closest('.faq-q');
+    if(!btn) return;
+    var item = btn.parentElement;
+    var open = item.classList.toggle('open');
+    btn.setAttribute('aria-expanded', String(open));
+  });
+
+  /* ---------- 评论发布 ---------- */
+  var commentForm = document.getElementById('commentForm');
+  var commentList = document.getElementById('commentList');
+  commentForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('commentName').value.trim();
+    var text = document.getElementById('commentText').value.trim();
+    if(!name || !text){
+      showToast('请填写称呼与留言内容');
+      return;
+    }
+    var now = new Date();
+    var pad = function(n){ return n < 10 ? '0' + n : '' + n; };
+    var dateStr = now.getFullYear() + '-' + pad(now.getMonth()+1) + '-' + pad(now.getDate());
+
+    var li = document.createElement('li');
+    var b = document.createElement('b');
+    b.textContent = name;
+    var time = document.createElement('time');
+    time.setAttribute('datetime', dateStr);
+    time.textContent = dateStr;
+    var p = document.createElement('p');
+    p.textContent = text;
+    li.appendChild(b);
+    li.appendChild(time);
+    li.appendChild(p);
+    commentList.insertBefore(li, commentList.firstChild);
+
+    commentForm.reset();
+    showToast('留言已发布，感谢你的现场经验分享');
+  });
+
+  /* ---------- 订阅表单 ---------- */
+  var subscribeForm = document.getElementById('subscribeForm');
+  var subMsg = document.getElementById('subMsg');
+  subscribeForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = document.getElementById('subMail').value.trim();
+    if(!val){
+      subMsg.textContent = '请先填写邮箱或手机号。';
+      return;
+    }
+    subMsg.textContent = '订阅成功，新一期精牛奶农边缘控制视频上线时会第一时间通知你。';
+    subscribeForm.reset();
+    showToast('订阅成功');
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- 作者弹窗 + 复制链接 + 分享 ---------- */
+  var authorModal = document.getElementById('authorModal');
+  var openAuthor = document.getElementById('openAuthor');
+  var closeAuthor = document.getElementById('closeAuthor');
+  openAuthor.addEventListener('click', function(){
+    authorModal.classList.add('show');
+    closeAuthor.focus();
+  });
+  closeAuthor.addEventListener('click', function(){
+    authorModal.classList.remove('show');
+    openAuthor.focus();
+  });
+  authorModal.addEventListener('click', function(e){
+    if(e.target === authorModal) authorModal.classList.remove('show');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && authorModal.classList.contains('show')){
+      authorModal.classList.remove('show');
+      openAuthor.focus();
+    }
+  });
+
+  var copyLinkBtn = document.getElementById('copyLinkBtn');
+  copyLinkBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try{
+        document.execCommand('copy');
+        showToast('链接已复制到剪贴板');
+      }catch(err){
+        showToast('复制失败，请手动复制地址栏链接');
+      }
+      document.body.removeChild(ta);
+    }
+  });
+
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    var title = document.title;
+    if(navigator.share){
+      navigator.share({title:title, url:url}).catch(function(){});
+    }else{
+      showToast('已生成分享提示，请把本站链接发给牧场同事');
+    }
+  });
+
+})();
+</script>
+</body>
+  </html>
